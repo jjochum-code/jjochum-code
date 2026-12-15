@@ -69,4 +69,4 @@
 
 `JavaScript` `HTML & CSS` `Canvas` `WebAudio` `Godot 4` `GDScript` `C++` `Arduboy` `Linux`
 
-<sub>Game Jams: Ludum Dare 23 (2012) · Saar Hackathon 2026</sub>
+<sub>Seit 2019 regelmäßig beim Saar Hackathon dabei.</sub>
