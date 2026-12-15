@@ -1,7 +1,7 @@
 <h1 align="center">Hallo, ich bin Jan 👋</h1>
 
 <p align="center">
-  Ich baue kleine Spiele und Lernsoftware, die man ohne Installation sofort ausprobieren kann –<br>
+  Ich baue kleine Spiele und Lernsoftware, die man ohne Installation sofort ausprobieren kann –
   am liebsten direkt im Browser, mit Pixel-Art und ganz ohne Ballast.
 </p>
 
@@ -25,7 +25,7 @@
       <a href="https://jjochum-code.github.io/super-strict-farmer/">▶ Spielen</a> · <a href="https://github.com/jjochum-code/super-strict-farmer">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://jjochum-code.github.io/letztes-signal/"><img src="https://raw.githubusercontent.com/jjochum-code/letztes-signal/HEAD/screenshots/spiel.jpg" alt="Letztes Signal: Pixel-Shooter auf einem Berg vor einer brennenden Stadt"></a>
+      <a href="https://jjochum-code.github.io/letztes-signal/"><img src="https://raw.githubusercontent.com/jjochum-code/letztes-signal/HEAD/screenshots/desktop.jpg" alt="Letztes Signal: Pixel-Shooter auf einem Berg aus alten Rechnern vor einer Stadtsilhouette"></a>
       <h3>Letztes Signal</h3>
       16-Bit-Arcade-Shooter: Als letzter Überlebender verteidigst du die letzten freien Computer gegen Roboter, Drohnen und Nano-Schwärme der KI.<br><br>
       <a href="https://jjochum-code.github.io/letztes-signal/">▶ Spielen</a> · <a href="https://github.com/jjochum-code/letztes-signal">Code</a>
