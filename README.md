@@ -39,7 +39,7 @@
       <a href="https://jjochum-code.github.io/Pixelquarium/">▶ Spielen</a> · <a href="https://github.com/jjochum-code/Pixelquarium">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://jjochum-code.github.io/Mucksmaeuschen/"><img src="https://raw.githubusercontent.com/jjochum-code/Mucksmaeuschen/HEAD/img/wald.png" alt="Mucksmäuschen: Pixel-Wald mit Bäumen und Himmel"></a>
+      <a href="https://jjochum-code.github.io/Mucksmaeuschen/"><img src="img/mucksmaeuschen-dschungel.jpg" alt="Mucksmäuschen: Dschungelwelt mit Orang-Utan an der Liane, Tukan, Schlange und Schmetterlingen, rechts die Lärmampel"></a>
       <h3>Mucksmäuschen</h3>
       Ruhespiel für Grundschulklassen: Ist die Klasse leise, wird die Spielwelt lebendig. Die Lautstärke wird nur lokal im Browser ausgewertet. Entstanden beim Saar Hackathon 2026.<br><br>
       <a href="https://jjochum-code.github.io/Mucksmaeuschen/">▶ Spielen</a> · <a href="https://github.com/jjochum-code/Mucksmaeuschen">Code</a>
