@@ -21,7 +21,7 @@
     <td width="50%" valign="top">
       <a href="https://jjochum-code.github.io/super-strict-farmer/"><img src="https://raw.githubusercontent.com/jjochum-code/super-strict-farmer/HEAD/docs/screenshot.png" alt="Super Strict Farmer: isometrische schwebende Insel mit zwei Bauernfamilien"></a>
       <h3>Super Strict Farmer</h3>
-      Worker-Placement-Duell auf einer winzigen schwebenden Insel. Ein Spiel von 2012 – aus Flash gerettet und als HTML5-Neuauflage zurückgeholt, mit KI-Gegner, Anleitung und Touch-Steuerung.<br><br>
+      Worker-Placement-Duell auf einer winzigen schwebenden Insel. Entstanden 2012 beim Game Jam Ludum Dare 23 – aus Flash gerettet und als HTML5-Neuauflage zurückgeholt, mit KI-Gegner, Anleitung und Touch-Steuerung.<br><br>
       <a href="https://jjochum-code.github.io/super-strict-farmer/">▶ Spielen</a> · <a href="https://github.com/jjochum-code/super-strict-farmer">Code</a>
     </td>
     <td width="50%" valign="top">
